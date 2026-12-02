@@ -1,0 +1,32 @@
+{
+  "name": "elocraft-chess-coach",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Personal Chess Coach & Training Studio powered by Stockfish 18 NNUE — built for improving legitimately on Chess.com and beyond.",
+  "type": "module",
+  "scripts": {
+    "setup-engine": "node scripts/setup-engine.mjs",
+    "postinstall": "node scripts/setup-engine.mjs",
+    "predev": "node scripts/setup-engine.mjs",
+    "dev": "vite --host 0.0.0.0 --port 5173",
+    "prebuild": "node scripts/setup-engine.mjs",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 4173"
+  },
+  "dependencies": {
+    "chess.js": "^1.4.0",
+    "lucide-react": "^0.525.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "stockfish": "18.0.8"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.11",
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "@vitejs/plugin-react": "^4.5.2",
+    "tailwindcss": "^4.1.11",
+    "typescript": "~5.8.3",
+    "vite": "^6.3.5"
+  }
+}
